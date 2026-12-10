@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.DS_Store
+
+# Azure deployment zip (rebuild with: npm run package:azure)
+mbd-learning-azure.zip
