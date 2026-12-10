@@ -9,3 +9,4 @@ pnpm-debug.log*
 
 # Azure deployment zip (rebuild with: npm run package:azure)
 mbd-learning-azure.zip
+mbd-learning-source.zip

@@ -2,11 +2,14 @@
   "name": "mbd-learning-paths",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "package:azure": "next build && node scripts/package-azure.js"
+    "package:azure": "node scripts/package-azure.js"
   },
   "dependencies": {
     "next": "14.2.15",
